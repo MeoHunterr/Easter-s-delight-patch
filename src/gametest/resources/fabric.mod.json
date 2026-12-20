@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "eastersdelight-patch-gametest",
+  "version": "1.0.0",
+  "name": "Easter's Delight Patch GameTests",
+  "description": "Automated Fabric GameTest suite for eastersdelight-patch.",
+  "environment": "*",
+  "entrypoints": {
+    "fabric-gametest": [
+      "com.meohunter.eastersdelight.gametest.EastersDelightGameTests"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": ">=26.3",
+    "fabric-api": "*",
+    "eastersdelight": "*",
+    "eastersdelight-patch": "*"
+  }
+}

@@ -1,0 +1,37 @@
+{
+	"schemaVersion": 1,
+	"id": "eastersdelight-patch",
+	"version": "${version}",
+	"name": "Easter's Delight Patch",
+	"description": "A Polymer Patch mod for Easter's Delight.",
+	"authors": [
+		"meohunter"
+	],
+	"contact": {
+		"homepage": "https://github.com/MeoHunterr/Easter-s-delight-patch",
+		"sources": "https://github.com/MeoHunterr/Easter-s-delight-patch",
+		"issues": "https://github.com/MeoHunterr/Easter-s-delight-patch/issues"
+	},
+	"license": "MIT",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.meohunter.eastersdelight.impl.EastersDelightPatch"
+		]
+	},
+	"mixins": [
+		"eastersdelight-patch.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.19.5",
+		"minecraft": ">=26.3",
+		"java": ">=25",
+		"fabric-api": "*",
+		"eastersdelight": "*",
+		"polymer-core": ">=0.18.0",
+		"polymer-blocks": ">=0.18.0",
+		"polymer-resource-pack": ">=0.18.0",
+		"polymer-resource-pack-extras": ">=0.18.0",
+		"polymer-virtual-entity": ">=0.18.0"
+	}
+}

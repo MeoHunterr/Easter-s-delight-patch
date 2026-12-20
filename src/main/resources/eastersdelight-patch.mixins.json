@@ -1,0 +1,21 @@
+{
+	"required": true,
+	"package": "com.meohunter.eastersdelight.mixin",
+	"compatibilityLevel": "JAVA_21",
+	"mixins": [
+		"block.EggPainterBlockMixin",
+		"register.ModBlocksMixin",
+		"register.ModDataComponentsMixin",
+		"register.ModItemGroupsMixin",
+		"register.ModItemsMixin",
+		"register.ModMenuTypesMixin",
+		"register.ModRecipesMixin",
+		"register.ModVillagersMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	},
+	"overwrites": {
+		"requireAnnotations": true
+	}
+}
